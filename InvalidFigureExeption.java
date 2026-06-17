@@ -1,0 +1,8 @@
+
+package figuresystem.figureproject;
+
+class InvalidFigureException extends Exception {
+    public InvalidFigureException(String message) {
+        super(message);
+    }
+}
